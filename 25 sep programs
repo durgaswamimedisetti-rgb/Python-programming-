@@ -1,0 +1,132 @@
+#Write a program to print given number is  armstrong number or not
+'''
+input:
+153
+output:
+Armstrong Number
+
+Explanation:sum of every digit cube is equilent to the given number
+1*1*1+5*5*5+3*3*3=1+125+27=153
+def isarmstrong(n):#153
+    dc=len(str(n))#this line is used to find the number of digits in the given number  dc=3
+    sum=0
+    temp=n#153
+    while n!=0:#015!=0
+        r=n%10#3
+        n=n//10#015
+        sum=sum+r**dc#27
+    if temp==sum:
+        return True
+    else:
+        return False
+
+
+#Driver code
+n=int(input())#153
+if isarmstrong(n):#153
+    print('Armstrong Number')
+else:
+    print('Not an Armstrong Number')
+'''
+
+#write a program to find the factors count for the given number
+'''
+input:
+10    1  2  3  4   5   6  7  8  9  10
+output:
+4
+input:
+6     1  2   3   4  5   6
+output:
+4
+
+n=int(input())#6
+count=0
+for i in range(1,n+1,1):#i=1 2 3 4 5 6
+    if n%i==0:#if it is true that means that the i value is the factor for given number n
+        count=count+1#4
+print(count)
+
+'''
+#write a program to print given number is prime number or not
+'''
+input:
+5
+output:
+Yes
+input:
+10
+output:
+No
+Explanation:
+A prime number has two factors one is 1 and another one is itself.
+
+n=int(input())#7
+count=0
+for i in range(1,n+1,1):#i=  
+    if n%i==0:#7%7
+        count=count+1#2
+
+if count==2:#2==2
+    print('Yes')
+else:
+    print('No')
+'''
+#write a program to print given number is prime number or not
+'''
+input:
+5
+output:
+Yes
+input:
+25
+output:
+No
+
+def isprime(n):
+    count=0
+    for i in range(1,n+1,1):
+        if n%i==0:
+            count=count+1
+    if count==2:
+        return True
+    else:
+        return False
+n=int(input())
+if isprime(n):
+    print('Yes')
+else:
+    print('No')
+
+'''
+#write a program to print given number is prime number or not
+'''
+input:
+4#no of test cases
+7#input1
+8#input2
+12#input3
+19#input4
+output:
+PRIME#output1
+NOT PRIME#output2
+NOT PRIME#output3
+PRIME#output4
+'''
+def isprime(n):#1
+    count=0
+    for i in range(1,n+1,1):#I= 3 4 5 6 7 8 9 10 11 12  13 14 15 16 17 18 19  
+        if n%i==0:#19%19
+            count=count+1#2
+    if count==2:#2==2
+        return True
+    else:
+        return False
+
+t=int(input())#no of test cases  4
+for i in range(t):#this loop repeats t number of times(4) 4
+    n=int(input())#19
+    if isprime(n):
+        print('PRIME')
+    else:
+        print('NOT PRIME')
